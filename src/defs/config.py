@@ -87,7 +87,7 @@ class Config:
 
     # ---------- INTERNAL ----------
     VERSION: str = "9.6.3"
-    EXPECTED_DATA_VERSION: float = 3.6
+    EXPECTED_DATA_VERSION: float = 3.7
 
     @classmethod
     def load(cls) -> Config:
