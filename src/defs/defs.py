@@ -277,7 +277,7 @@ def validate_nse_actions_file(nse: NSE):
                 to_date=dates.dt + timedelta(8),
             )
 
-            meta[f"{action}ActionsExpiry"] = (dates.dt + timedelta(7)).isoformat()
+            meta[f"{action}ActionsExpiry"] = (dates.dt + timedelta(4)).isoformat()
         else:
             expiry_date = datetime.fromisoformat(
                 meta[f"{action}ActionsExpiry"]
