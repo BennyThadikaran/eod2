@@ -140,4 +140,6 @@ nsePRZip
 nse_cookies.pkl
 src/defs/user.json
 src/data/*
+src/renderer/plugins/*.py
 !src/data/sectors.csv
+cookies.txt
