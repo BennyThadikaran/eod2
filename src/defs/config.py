@@ -86,7 +86,7 @@ class Config:
     PRESET: Dict[str, Any] = field(default_factory=dict)
 
     # ---------- INTERNAL ----------
-    VERSION: str = "9.6.4"
+    VERSION: str = "9.6.5"
     EXPECTED_DATA_VERSION: float = 3.7
 
     @classmethod
